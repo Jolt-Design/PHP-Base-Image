@@ -121,26 +121,27 @@ __metadata:
   resolution: "@joltdesign/docker-php-base@workspace:."
   dependencies:
     "@biomejs/biome": "npm:2.6.9"
-    "@joltdesign/scripts": "npm:^2.6.0"
+    "@joltdesign/scripts": "npm:^2.7.2"
   languageName: unknown
   linkType: soft
 
-"@joltdesign/scripts@npm:^2.6.0":
-  version: 2.6.0
-  resolution: "@joltdesign/scripts@npm:2.6.0"
+"@joltdesign/scripts@npm:^2.7.2":
+  version: 2.7.2
+  resolution: "@joltdesign/scripts@npm:2.7.2"
   dependencies:
     ansis: "npm:^4.5.0"
     change-case: "npm:^5.4.4"
     clipanion: "npm:^4.0.0-rc.4"
     dotenv: "npm:^18.0.10"
     execa: "npm:^10.2.1"
-    object-resolve-path: "npm:^1.1.1"
+    object-resolve-path: "npm:^1.2.0"
     typanion: "npm:^3.14.0"
     which: "npm:^7.0.0"
+    yaml: "npm:^2.9.1"
     zod: "npm:^4.6.7"
   bin:
     jolt: ./bin/jolt.js
-  checksum: 10c0/00405210f80795f81be1a64bfb39f03eb8aff032c9c0485a1f4d5501a2c4eff62b6889f498cb9a924241fb0b3c7d947c5e0ac515f4d8a4f19a3f206bee9424d4
+  checksum: 10c0/a09cb1fbb3d0453cde42f9bf8213200993215254a8949aea718bfc954a58268bd7769616182e5757ace6f3409091e3ba70481e36fdc5c306258f3bcc880905a9
   languageName: node
   linkType: hard
 
@@ -276,10 +277,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"object-resolve-path@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "object-resolve-path@npm:1.1.1"
-  checksum: 10c0/dba6e88fe4e3919b5638e39a07dde47d85b85e95d567bc6d99122c6c51eb454658de83ade3eab30c7a15a885c7861860fc691ec7c240f2ffb353542dfd4019ea
+"object-resolve-path@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "object-resolve-path@npm:1.2.0"
+  checksum: 10c0/870587e3bf65331487b00a0d617ee89c6b5a1d944a56e4d16dfe0aa21541ca6c3e5b442c0a212a811261f9146873830ba168edce5dd0e6f348770b2e91ffd19f
   languageName: node
   linkType: hard
 
@@ -351,6 +352,15 @@ __metadata:
   bin:
     node-which: bin/which.js
   checksum: 10c0/ca0b54f198f78bbc4b7c02e34bda8d335cb352e0adb4cbca1c37b1a957af3a879a82c4c27ca6525bc942f548d8b64f816ef6528360af9f3de55ffb9b979b620d
+  languageName: node
+  linkType: hard
+
+"yaml@npm:^2.9.1":
+  version: 2.9.1
+  resolution: "yaml@npm:2.9.1"
+  bin:
+    yaml: bin.mjs
+  checksum: 10c0/9d06676ef02b89559a8b10a71882bd2cdae81e8393dc8dbc871615c3259475d9609ad973d19cb3c9e71e72d6206e3d1e7aa241c7e55f3d16fd2e77db305827d6
   languageName: node
   linkType: hard
 
